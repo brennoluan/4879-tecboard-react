@@ -1,4 +1,4 @@
-import { createTheme } from '@mui/material/styles'
+import { createTheme } from '@mui/material/styles';
 
 const commonTypography = {
   fontFamily: 'Orbitron, Arial, sans-serif',
@@ -7,7 +7,7 @@ const commonTypography = {
     lineHeight: '60px',
     fontWeight: 500,
   },
-}
+};
 
 const buttonOverrides = {
   root: {
@@ -23,7 +23,7 @@ const buttonOverrides = {
       backgroundColor: '#12c4a0',
     },
   },
-}
+};
 
 const outlinedInputOverrides = {
   root: {
@@ -51,7 +51,7 @@ const outlinedInputOverrides = {
       fontSize: '16px',
     },
   },
-}
+};
 
 const selectOverrides = {
   root: {
@@ -72,7 +72,7 @@ const selectOverrides = {
       fontSize: '16px',
     },
   },
-}
+};
 
 export const darkTheme = createTheme({
   typography: commonTypography,
@@ -109,7 +109,7 @@ export const darkTheme = createTheme({
     text: { primary: '#fff', secondary: '#33353F' },
     primary: { main: '#17D9B1' },
   },
-})
+});
 
 export const lightTheme = createTheme({
   typography: commonTypography,
@@ -130,6 +130,4 @@ export const lightTheme = createTheme({
     text: { primary: '#212121', secondary: '#666' },
     primary: { main: '#17D9B1' },
   },
-})
-
-export default darkTheme
+});
